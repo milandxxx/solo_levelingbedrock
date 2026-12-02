@@ -1,0 +1,13 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:recipe_shaped": {
+    "description": { "identifier": "solo:daga_cazador" },
+    "tags": ["crafting_table"],
+    "pattern": [" I ", " I ", " S "],
+    "key": {
+      "I": { "item": "minecraft:iron_ingot" },
+      "S": { "item": "minecraft:stick" }
+    },
+    "result": { "item": "solo:daga_cazador" }
+  }
+}

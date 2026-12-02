@@ -3,6 +3,7 @@ import { world, system } from "@minecraft/server";
 import { XP_POR_MOB, XP_POR_DEFECTO } from "./config.js";
 import { ganarXp, obtenerCazador } from "./cazador.js";
 import "./armas.js";
+import "./sombras.js";
 
 // Al morir un mob, el jugador que lo mato gana XP
 world.afterEvents.entityDie.subscribe((evento) => {

@@ -1,0 +1,54 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Solo Leveling BP",
+    "description": "Sistema de niveles de cazador, rangos E-S y sombras de Solo Leveling",
+    "uuid": "367dd6cb-245c-4729-a2ea-b6546b0e761d",
+    "version": [
+      0,
+      1,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "d4527b15-5c38-4f09-8d34-00fe93fd68e8",
+      "version": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "21f037f8-0a8f-46cd-9506-51531e72443c",
+      "version": [
+        0,
+        1,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.0.0"
+    },
+    {
+      "uuid": "86285d9b-05d1-43ac-9434-dd864d5ed93d",
+      "version": [
+        0,
+        1,
+        0
+      ]
+    }
+  ]
+}
